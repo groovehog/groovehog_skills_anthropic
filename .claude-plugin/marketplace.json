@@ -1,0 +1,17 @@
+{
+  "name": "groovehog",
+  "owner": {
+    "name": "Groovehog",
+    "email": "info@groovehog.com"
+  },
+  "metadata": {
+    "description": "Groovehog's plugin: find and hear music, musical concepts and playable instruments from groovehog.com."
+  },
+  "plugins": [
+    {
+      "name": "groovehog",
+      "source": "./",
+      "description": "Find music in Groovehog's catalog, hear previews and musical concepts in the chat, and try Groovehog's keys and drums."
+    }
+  ]
+}

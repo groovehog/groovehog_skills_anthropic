@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "groovehog": {
+      "type": "http",
+      "url": "https://groovehog.com/mcp"
+    }
+  }
+}

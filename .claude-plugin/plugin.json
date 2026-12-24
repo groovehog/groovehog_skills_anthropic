@@ -1,0 +1,22 @@
+{
+  "name": "groovehog",
+  "version": "1.0.0",
+  "description": "Find music in Groovehog's catalog, hear previews and musical concepts in the chat, and try Groovehog's keys and drums.",
+  "author": {
+    "name": "Groovehog",
+    "url": "https://groovehog.com"
+  },
+  "homepage": "https://groovehog.com",
+  "repository": "https://github.com/groovehog/groovehog_skills_anthropic",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://groovehog.com/privacy",
+  "supportUrl": "https://groovehog.com/docs",
+  "documentationUrl": "https://groovehog.com/docs/ai-assistants",
+  "keywords": [
+    "music",
+    "ear training",
+    "music education",
+    "instruments"
+  ]
+}
